@@ -28,6 +28,20 @@ json
 "msg": 12
 failed=0, changed=0 — плейбук отработал корректно и идемпотентно.
 
-Значение some_fact для test.yml — 12
+Значение some_fact для test.yml = 12
 
-2. 
+
+2. <img width="1121" height="380" alt="image" src="https://github.com/user-attachments/assets/f77e988e-eee1-48b1-a7de-94c2b71a665b" />
+3. Запуск плейбука на prod.yml
+   <img width="1134" height="539" alt="image" src="https://github.com/user-attachments/assets/452aee76-2c74-4bd3-aa81-36fab3253e6d" />
+5. Добавьте факты в group_vars каждой из групп хостов так, чтобы для some_fact получились значения: для deb — deb default fact, для el — el default fact.
+<img width="1119" height="531" alt="image" src="https://github.com/user-attachments/assets/b0bbe4d0-0ff3-4884-9b89-3d88d963ed0d" />
+
+6. При помощи ansible-vault зашифруйте факты в group_vars/deb и group_vars/el с паролем netology.
+   <img width="1124" height="181" alt="image" src="https://github.com/user-attachments/assets/9ea5156f-0a78-4ddd-831d-ef013aebbec0" />
+
+   <img width="1122" height="397" alt="image" src="https://github.com/user-attachments/assets/a6c55374-2a80-422c-b428-4289bc0b5d60" />
+
+
+9. Смотрим список плагинов
+    
