@@ -44,4 +44,11 @@ failed=0, changed=0 — плейбук отработал корректно и 
 
 
 9. Смотрим список плагинов
-    
+    <img width="1116" height="492" alt="image" src="https://github.com/user-attachments/assets/597964ad-d1fc-46be-a936-e5a93731b696" />
+
+
+
+<img width="1125" height="575" alt="image" src="https://github.com/user-attachments/assets/add26ea8-ed12-411e-916b-30df773de10f" />
+
+
+
